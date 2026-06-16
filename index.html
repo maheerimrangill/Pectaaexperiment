@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PECTTA Kamalia | Teacher Training Institute</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0b0f1a;
+color:#e6e6e6;
+overflow-x:hidden;
+}
+
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:rgba(10,15,30,0.85);
+backdrop-filter:blur(10px);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+font-size:20px;
+font-weight:700;
+color:#00d4ff;
+letter-spacing:1px;
+}
+
+nav a{
+color:#e6e6e6;
+text-decoration:none;
+margin:0 12px;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.btn{
+padding:10px 18px;
+background:#00d4ff;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+color:#000;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+url('https://images.unsplash.com/photo-1523240795612-9a054b0db644') center/cover;
+position:relative;
+}
+
+.hero-content{
+max-width:800px;
+animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+font-size:52px;
+color:#fff;
+margin-bottom:15px;
+}
+
+.hero h1 span{
+color:#00d4ff;
+}
+
+.hero p{
+font-size:16px;
+line-height:1.7;
+color:#cfcfcf;
+margin-bottom:25px;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+section{
+padding:90px 80px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:34px;
+color:#00d4ff;
+}
+
+.section-title p{
+color:#aaa;
+margin-top:10px;
+}
+
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+
+.card{
+background:rgba(255,255,255,0.04);
+padding:25px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,0.06);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:rgba(0,212,255,0.08);
+border-color:#00d4ff;
+}
+
+.card h3{
+color:#fff;
+margin-bottom:10px;
+}
+
+.card p{
+color:#bdbdbd;
+font-size:14px;
+line-height:1.6;
+}
+
+
+.about-box{
+max-width:900px;
+margin:auto;
+text-align:center;
+color:#bdbdbd;
+line-height:1.8;
+}
+
+.highlight{
+display:flex;
+justify-content:space-around;
+margin-top:50px;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.highlight div{
+text-align:center;
+}
+
+.highlight h3{
+color:#00d4ff;
+font-size:28px;
+}
+
+.highlight p{
+color:#aaa;
+font-size:13px;
+}
+
+
+
+@media(max-width:768px){
+
+header{
+padding:15px 20px;
+flex-direction:column;
+gap:10px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+section{
+padding:70px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+<div class="logo">PECTTA KAMALIA</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#programs">Programs</a>
+<a href="#stats">Stats</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<button class="btn">Apply</button>
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>Build Your Future as a <span>Professional Educator</span></h1>
+
+<p>
+PECTTA Kamalia is a modern teacher training institute offering B.Ed (Hons),
+professional development programs, and advanced educational training for future educators.
+</p>
+
+<div class="hero-buttons">
+<button class="btn">Get Admission</button>
+<button class="btn" style="background:transparent;color:#00d4ff;border:1px solid #00d4ff;">Explore Programs</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="section-title">
+<h2>About PECTTA Kamalia</h2>
+<p>Teacher Training Institute | B.Ed (Hons) Education System</p>
+</div>
+
+<div class="about-box">
+PECTTA Kamalia is a professional teacher training institute dedicated to building
+future educators with strong academic knowledge, modern teaching skills, and
+practical classroom experience.
+
+We focus on developing leadership in education, discipline in teaching methods,
+and innovation in learning systems so our graduates can perform in national and
+international education environments.
+</div>
+
+<div class="highlight">
+
+<div>
+<h3>15+</h3>
+<p>Years Experience</p>
+</div>
+
+<div>
+<h3>1200+</h3>
+<p>Students Trained</p>
+</div>
+
+<div>
+<h3>85+</h3>
+<p>Expert Faculty</p>
+</div>
+
+<div>
+<h3>40+</h3>
+<p>Programs</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="programs">
+
+<div class="section-title">
+<h2>Our Academic Programs</h2>
+<p>Professional Teacher Development Courses</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>B.Ed (Hons) 4-Year Degree</h3>
+<p>
+A complete professional degree focusing on pedagogy, psychology of learning,
+classroom management, and teaching practice in real schools.
+</p>
+</div>
+
+<div class="card">
+<h3>Short Teacher Training Courses</h3>
+<p>
+Skill-based training programs designed for improving teaching techniques,
+lesson planning, and student engagement strategies.
+</p>
+</div>
+
+<div class="card">
+<h3>Educational Workshops</h3>
+<p>
+Regular workshops on modern education systems, digital teaching tools,
+and professional development of teachers.
+</p>
+</div>
+
+<div class="card">
+<h3>Internship Program</h3>
+<p>
+Practical teaching experience in affiliated schools with mentorship
+from senior education professionals.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="faculty">
+
+<div class="section-title">
+<h2>Our Expert Faculty</h2>
+<p>Experienced Education Professionals</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Senior Lecturers</h3>
+<p>Highly qualified teachers with years of academic experience in education fields.</p>
+</div>
+
+<div class="card">
+<h3>Subject Specialists</h3>
+<p>Experts in Science, Arts, English, and Educational Psychology.</p>
+</div>
+
+<div class="card">
+<h3>Visiting Faculty</h3>
+<p>Guest lecturers from universities and professional education institutes.</p>
+</div>
+
+<div class="card">
+<h3>Training Coaches</h3>
+<p>Professional trainers focusing on teaching methodology and classroom skills.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="stats">
+
+<div class="section-title">
+<h2>Institution Impact</h2>
+<p>Our Growth in Numbers</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3 style="color:#00d4ff;font-size:32px;">1200+</h3>
+<p>Students Enrolled</p>
+</div>
+
+<div class="card">
+<h3 style="color:#00d4ff;font-size:32px;">500+</h3>
+<p>Graduates Working</p>
+</div>
+
+<div class="card">
+<h3 style="color:#00d4ff;font-size:32px;">85+</h3>
+<p>Professional Faculty</p>
+</div>
+
+<div class="card">
+<h3 style="color:#00d4ff;font-size:32px;">40+</h3>
+<p>Training Programs</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="testimonials">
+
+<div class="section-title">
+<h2>What Students Say</h2>
+<p>Real feedback from trainees</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<p>"PECTTA Kamalia changed my teaching skills completely. Now I feel confident in classroom management."</p>
+<br>
+<h3 style="color:#00d4ff;">— Ayesha Khan</h3>
+</div>
+
+<div class="card">
+<p>"Best teacher training institute in our region. Very professional environment and experienced faculty."</p>
+<br>
+<h3 style="color:#00d4ff;">— Ali Raza</h3>
+</div>
+
+<div class="card">
+<p>"The B.Ed (Hons) program is well structured and practical. Highly recommended."</p>
+<br>
+<h3 style="color:#00d4ff;">— Sara Malik</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="admission">
+
+<div class="section-title">
+<h2>Online Admission</h2>
+<p>Apply now for B.Ed (Hons) & Training Programs</p>
+</div>
+
+<div style="max-width:600px;margin:auto;">
+
+<div class="card">
+
+<input type="text" placeholder="Full Name" style="width:100%;padding:12px;margin:8px 0;border-radius:6px;border:none;">
+<input type="email" placeholder="Email Address" style="width:100%;padding:12px;margin:8px 0;border-radius:6px;border:none;">
+<input type="text" placeholder="Phone Number" style="width:100%;padding:12px;margin:8px 0;border-radius:6px;border:none;">
+<textarea placeholder="Your Message" style="width:100%;padding:12px;margin:8px 0;border-radius:6px;border:none;height:100px;"></textarea>
+
+<button class="btn" style="width:100%;">Submit Application</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="faq">
+
+<div class="section-title">
+<h2>Frequently Asked Questions</h2>
+<p>Common queries about admissions & programs</p>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h3>What is eligibility for B.Ed (Hons)?</h3>
+<p class="ans" style="display:none;color:#aaa;margin-top:10px;">
+Intermediate or equivalent qualification is required for admission.
+</p>
+</div>
+
+<br>
+
+<div class="card" onclick="toggle(this)">
+<h3>Do you provide teaching practice?</h3>
+<p class="ans" style="display:none;color:#aaa;margin-top:10px;">
+Yes, students are placed in real schools for practical teaching experience.
+</p>
+</div>
+
+<br>
+
+<div class="card" onclick="toggle(this)">
+<h3>Is certificate recognized?</h3>
+<p class="ans" style="display:none;color:#aaa;margin-top:10px;">
+Yes, all certificates are issued by the institute with proper verification.
+</p>
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>Get in touch with PECTTA Kamalia</p>
+</div>
+
+<div class="about-box">
+<p><b>Address:</b> Kamalia, Punjab, Pakistan</p>
+<p><b>Email:</b> info@pectta.edu.pk</p>
+<p><b>Phone:</b> +92 300 0000000</p>
+</div>
+
+</section>
+
+
+<footer style="background:#05070d;padding:40px;text-align:center;border-top:1px solid rgba(255,255,255,0.05);">
+
+<h2 style="color:#00d4ff;">PECTTA KAMALIA</h2>
+<p style="color:#aaa;margin-top:10px;">
+Teacher Training Institute | B.Ed (Hons) Programs | Professional Education System
+</p>
+
+<p style="margin-top:20px;color:#666;font-size:13px;">
+© 2026 PECTTA Kamalia. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+function toggle(el){
+let ans = el.querySelector(".ans");
+ans.style.display = (ans.style.display === "block") ? "none" : "block";
+}
+
+</script>
+
+</body>
+</html>
